@@ -31,9 +31,13 @@
 <h2>Begin hier</h2>
 
 <p>Kies een onderwerp in het menu om te starten met verkennen.</p>
-[[MongoDB]]
-[[Docker-Wiki]]
+
+[[MongoDB]] 
+
+[[Docker-Wiki]] 
+
 [[CI-CD]]
+
 [[CMS]]
 
 </body>
