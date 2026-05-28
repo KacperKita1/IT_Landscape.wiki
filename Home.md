@@ -40,5 +40,10 @@
 
 [[CMS]]
 
+<h2>Geniet van de tutorial!!</h2>
+
+<img width="640" height="632" alt="ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/c5ecc0e6-0982-4edb-827f-78f43f8cd85a" />
+
+
 </body>
 </html>
