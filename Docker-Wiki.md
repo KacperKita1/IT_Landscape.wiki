@@ -8,7 +8,7 @@
 </code></pre><p>Veelgebruikte opties:</p><ul><li><p><code inline="">:latest</code> → nieuwste versie</p></li><li><p><code inline="">:tag</code> → specifieke versie</p></li></ul><p>Voorbeeld:</p><pre><code class="language-bash">docker pull ubuntu:22.04
 </code></pre><hr><h2>docker images</h2><p>Toont alle lokaal beschikbare images.</p><pre><code class="language-bash">docker images
 </code></pre><hr><h2>docker run</h2><p>Start een container vanuit een image.</p><pre><code class="language-bash">docker run nginx
-</code></pre><p>Veelgebruikte opties:</p>
+<p>Veelgebruikte opties:</p>
 Optie | Betekenis
 -- | --
 -d | Detached mode
