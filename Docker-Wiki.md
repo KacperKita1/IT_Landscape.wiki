@@ -1,6 +1,5 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><pre><code class="language-md"># Docker Wiki
 
 Welkom op de GitHub Wiki over Docker. In deze documentatie leer je wat Docker is, hoe je Docker installeert, welke basiscommando’s belangrijk zijn en hoe Dockerfiles en Docker Compose werken.
 
