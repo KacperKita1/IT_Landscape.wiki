@@ -57,6 +57,7 @@ Meer info:
 
 <pre><code class="language-bash">docker pull mongo
 </code></pre>
+<img width="779" height="224" alt="image" src="https://github.com/user-attachments/assets/da5d0c79-e5f3-4009-92ba-f278ffd78be7" />
 
 <h3>Stap 2: MongoDB container starten</h3>
 
@@ -69,6 +70,7 @@ Meer info:
 <h4>of alles op 1 lijn </h4>
 <pre><code class="language-bash">docker run -d --name mongodb -p 27017:27017 -v mongodb_data:/data/db mongo
 </code></pre>
+<img width="849" height="238" alt="image" src="https://github.com/user-attachments/assets/22f1b4ad-8e32-478f-80e8-373637444fd1" />
 
 
 <h3>Stap 3: Installatie testen</h3>
@@ -80,12 +82,7 @@ docker logs mongodb
 <p>Controleer of de container correct draait.</p>
 
 <h3>Screenshots installatie</h3>
-
-<ul>
-<li>Docker Desktop met draaiende MongoDB container</li>
-<li>Terminal output van docker ps</li>
-<li>Logs van MongoDB container</li>
-</ul>
+<img width="947" height="370" alt="image" src="https://github.com/user-attachments/assets/632da30d-4636-4560-83e2-a6b4dfdf2fb3" />
 
 <!-- Docker beheer -->
 <hr>
